@@ -1,0 +1,244 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* === ENCABEZADO PRINCIPAL === */
+header {
+  background-color: #003049;
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.logo-placeholder {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px auto;
+  border-radius: 50%;
+  background-color: #5BC0BE;
+}
+
+.tagline {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  text-align: center; /* ✅ Centra el texto “Welcome to my research portfolio” */
+}
+
+/* === NAVEGACIÓN === */
+nav {
+  margin-top: 30px;
+}
+
+nav button {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 24px;
+  background-color: #5BC0BE;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+nav button:hover {
+  background-color: #3a9ea0;
+}
+
+@media (min-width: 600px) {
+  nav button {
+    margin: 0 15px;
+    padding: 14px 32px;
+  }
+}
+
+/* === SUBENCABEZADO === */
+.sub-header {
+  background-color: #003049;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 20px;
+}
+
+/* === CONTENIDO PRINCIPAL === */
+.content {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+/* === TÍTULOS === */
+h3 {
+  color: #00539C;
+  font-size: 26px;
+  font-weight: 700;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+h4 {
+  color: #004C91;
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+h5 {
+  color: #0073C0;
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+/* === PÁRRAFOS === */
+p {
+  text-align: justify;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+/* === REFERENCIAS === */
+.referencias {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.referencias h2 {
+  color: #004C91;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.referencias h3 {
+  color: #0056B3;
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.referencias ol {
+  margin-left: 20px;
+}
+
+.referencias li {
+  margin-bottom: 18px;
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+/* === ENLACES (LINKS) DE REFERENCIAS === */
+.referencias a {
+  color: #0056B3; /* azul profesional */
+  font-weight: bold;
+  text-decoration: none;
+  word-break: break-all; /* evita desbordes */
+  transition: color 0.3s ease;
+}
+
+.referencias a:hover {
+  color: #003f87; /* azul más oscuro al pasar el cursor */
+  text-decoration: underline;
+}
+
+/* === CENTRAR IMÁGENES DEL CONTENIDO (base) === */
+.content img,
+main img,
+section img {
+  display: block;
+  margin: 20px auto; /* centra horizontalmente */
+  max-width: 90%; /* evita que se salga del ancho */
+  height: auto;
+  border-radius: 4px; /* opcional: bordes suaves */
+}
+
+/* =========================================================
+   A PARTIR DE AQUÍ: REGLAS ADICIONALES (NO MODIFICAN LO ANTERIOR)
+   ========================================================= */
+
+/* Forzar centrado para imágenes sueltas en el body o figuras */
+body > img,
+figure img {
+  display: block !important;
+  float: none !important;
+  margin: 20px auto !important;
+  height: auto;
+}
+
+/* Si la imagen tiene float inline, neutralizarlo y centrar */
+img[style*="float:left"],
+img[style*="float: left"],
+img[style*="float:right"],
+img[style*="float: right"] {
+  float: none !important;
+  display: block !important;
+  margin: 20px auto !important;
+}
+
+/* Utilidad: permite centrar cualquier imagen solo añadiendo class="center-me" */
+img.center-me {
+  display: block !important;
+  float: none !important;
+  margin: 20px auto !important;
+  height: auto;
+}
+
+/* =========================================================
+   LO NUEVO (títulos azules y texto limpio SIN rayas)
+   ========================================================= */
+
+/* h1 y h2 azules */
+h1,
+h2 {
+  color: #004C91 !important;
+  font-weight: 700;
+  border: none !important;
+  padding-bottom: 0;
+  margin-bottom: 10px;
+}
+
+/* Azul para secciones de referencias */
+.Referencias h2,
+.Referencias h3 {
+  color: #004C91;
+  border: none !important;
+}
+
+/* PALABRAS CLAVES, KEY WORDS, ABSTRACT en azul sin líneas */
+h3 {
+  color: #004C91;
+  font-size: 24px;
+  font-weight: 800;
+  text-transform: uppercase;
+  border: none !important;
+}
+
+/* Introducción y subtítulos azules sin borde */
+h4 {
+  color: #004C91;
+  border: none !important;
+}
+
+/* Texto pequeño de palabras clave */
+.palabras-clave {
+  font-size: 14px;
+  color: #333;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
